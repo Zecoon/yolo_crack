@@ -1,0 +1,7 @@
+path: L:/PythonCode/PySideCode/YOLOv8v5Code/CrackDetection/datasets/CrackRoad
+train: train/images/
+val: valid/images/
+test: test/images/
+nc: 1
+names:
+- crack
